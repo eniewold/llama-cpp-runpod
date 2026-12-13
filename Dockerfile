@@ -1,7 +1,7 @@
 # Official llama.cpp server image. The digest pin is managed automatically by
 # .github/workflows/latest-llamacpp.yml, which follows the floating
 # server-cuda tag and cuts a release named after the llama.cpp build number.
-FROM ghcr.io/ggml-org/llama.cpp:server-cuda@sha256:1bee19406ea656879348cc0ac02cc5292d76a25e9d73afcc8c26e15871cca979
+FROM ghcr.io/ggml-org/llama.cpp:server-cuda@sha256:e36af9f4b2da432c19593c89b6f2dae927e031752a4adb4febc401a0631e0390
 
 ENV PYTHONUNBUFFERED=1
 
